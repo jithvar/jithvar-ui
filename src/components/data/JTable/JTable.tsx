@@ -1007,19 +1007,19 @@ if (!response.ok) {
 
 
 
-  const clearAll = useCallback(() => {
-    setState(prev => ({
-      page: 1,
-      pageSize: defaultPageSize,
-      sortColumn: null,
-      sortDirection: 'asc',
-      universalSearch: '',
-      columnFilters: {},
-      selectedRows: [],
-      visibleColumns: columns.filter(c => c.visible !== false).map(c => c.key),
-      activeFilterColumn: null,
-    }));
-  }, [columns, defaultPageSize]);
+  // const clearAll = useCallback(() => {
+  //   setState(prev => ({
+  //     page: 1,
+  //     pageSize: defaultPageSize,
+  //     sortColumn: null,
+  //     sortDirection: 'asc',
+  //     universalSearch: '',
+  //     columnFilters: {},
+  //     selectedRows: [],
+  //     visibleColumns: columns.filter(c => c.visible !== false).map(c => c.key),
+  //     activeFilterColumn: null,
+  //   }));
+  // }, [columns, defaultPageSize]);
 
   const exportToExcel = useCallback(async (options: ExportOptions) => {
     setExportLoading(true);
@@ -1301,7 +1301,7 @@ if (!response.ok) {
 
 
 
-          {/* Clear All Button */}
+          {/* Clear All Button 
           <button
             className="jv-jtable-column-toggle-btn"
             onClick={clearAll}
@@ -1310,7 +1310,7 @@ if (!response.ok) {
             title="Clear all filters, search, sorting and selections"
           >
             🗑️ Clear All
-          </button>
+          </button> */}
         </div>
       </div>
 
